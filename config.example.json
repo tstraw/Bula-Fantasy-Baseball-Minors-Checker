@@ -1,0 +1,12 @@
+{
+  "espn": {
+    "league_id": 207646,
+    "year": 2026,
+    "swid": "{YOUR_SWID_HERE}",
+    "espn_s2": "YOUR_ESPN_S2_COOKIE_HERE"
+  },
+  "google_sheets": {
+    "spreadsheet_id": "1LhfxamsPgDVK8F4B5khO5PiotFIfARFzmuyjImpSJHg",
+    "worksheet_name": "2026"
+  }
+}
